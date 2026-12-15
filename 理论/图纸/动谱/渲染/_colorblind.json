@@ -1,0 +1,24 @@
+{
+  "theme": "base",
+  "themeVariables": {
+    "fontFamily": "sans-serif",
+    "primaryColor": "#0072B2",
+    "primaryBorderColor": "#000000",
+    "primaryTextColor": "#000000",
+    "lineColor": "#D55E00",
+    "secondaryColor": "#F0E442",
+    "tertiaryColor": "#009E73",
+    "actorBkg": "#0072B2",
+    "actorBorder": "#000000",
+    "actorTextColor": "#000000",
+    "actorLineColor": "#D55E00",
+    "signalColor": "#000000",
+    "signalTextColor": "#000000",
+    "messageLineColor": "#D55E00",
+    "noteBkgColor": "#F0E442",
+    "noteBorderColor": "#000000",
+    "noteTextColor": "#000000",
+    "labelTextColor": "#000000",
+    "textColor": "#000000"
+  }
+}

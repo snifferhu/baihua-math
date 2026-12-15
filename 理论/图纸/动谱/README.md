@@ -8,7 +8,9 @@
 | MOTU-C2a-20261215-01.yaml | 教学卡学习闭环线 动谱源（改图改这里） |
 | MOTU-C2a-20261215-01.md | motu compile 输出（Mermaid） |
 | 渲染/MOTU-C2a-20261215-01.svg | motu render 输出（矢量；README 嵌入用） |
-| 渲染/MOTU-C2a-20261215-01.png | motu render 输出（位图） |
+| 渲染/MOTU-C2a-20261215-01.png | motu render 输出（位图；README 显示用这个） |
+
+> Gitee 的 raw 把 `.svg` 以 `text/plain` 返回，Markdown 图片标签不把它当图显示；README 里嵌 PNG，SVG 只作矢量链接。
 
 ## 许可
 

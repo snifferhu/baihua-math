@@ -10,6 +10,10 @@
 | 渲染/MOTU-C2a-20261215-01.svg | motu render 输出（矢量；README 嵌入用） |
 | 渲染/MOTU-C2a-20261215-01.png | motu render 输出（位图） |
 
+## 许可
+
+本目录下的 motu 动谱源（`*.yaml`）与 motu 编译/渲染输出（`*.md`、`渲染/*.svg`、`渲染/*.png` 等）按 **GNU GPL v3.0（仅 v3.0，GPL-3.0-only）** 授权，全文见 [LICENSE](LICENSE) 与 [motu 仓库](https://gitee.com/sniffhu/motu)；不适用本仓的 CC BY-NC-SA 4.0（见根目录 [LICENSE](../../../LICENSE)）。SVG 内嵌的 Recursive 字体按 SIL OFL 1.1 授权。
+
 ## 重生成（在 ../motu 下）
 
 ```bash

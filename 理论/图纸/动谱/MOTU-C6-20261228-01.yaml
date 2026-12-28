@@ -1,0 +1,111 @@
+meta:
+  id: "MOTU-C6-20261228-01"
+  title: "认知幻觉三曲线：AI 知识指数增长 vs 人对数饱和 vs 持续学习者线性追赶"
+  version: "v0.5"
+  status: "已签收"
+  created: "2026-12-28T15:10:00+08:00"
+  updated: "2026-12-28T16:21:00+08:00"
+  source: "设计导论 1.1 配图"
+  owner: "作者（本线 AI）"
+  category: "C6"
+  constraints: ["M1", "M2", "M3"]
+  purpose: "画出夹角 A（对数 vs 指数）与夹角 B（线性 vs 指数）的阴影面积，即「认知幻觉」"
+  audience: ["作者", "读者"]
+  decision: "判断三曲线是否一眼看清"
+  legend:
+    primary: "三色三曲线"
+    colors: []
+  render:
+    tool: "matplotlib"
+    script: "scripts/render-c6-tri-curve.py"
+    note: "v0.4 起弃 mermaid xychart（无线性轴/无 fill 原语，2026-12-28 用户裁 1A）；数据源仍是本 yaml，改图仍改本文件"
+  signoff:
+    by: "用户"
+    at: "2026-12-28T16:21:00+08:00"
+    words: "nice 好用！！！"
+    scope: "matplotlib 双面板版（线性轴主图＋对数轴副图＋夹角 A/B 阴影）；形态/配色/直标/字号均过目"
+
+elements:
+  - id: "ai"
+    kind: "折线点"
+    label: "AI 知识（指数）"
+    xy_x: "2026"
+    xy_y: 1
+  - id: "ai2"
+    kind: "折线点"
+    label: "AI 知识（指数）"
+    xy_x: "2027"
+    xy_y: 3
+  - id: "ai3"
+    kind: "折线点"
+    label: "AI 知识（指数）"
+    xy_x: "2028"
+    xy_y: 9
+  - id: "ai4"
+    kind: "折线点"
+    label: "AI 知识（指数）"
+    xy_x: "2029"
+    xy_y: 27
+  - id: "ai5"
+    kind: "折线点"
+    label: "AI 知识（指数）"
+    xy_x: "2030"
+    xy_y: 81
+  - id: "log"
+    kind: "折线点"
+    label: "绝大多数人（对数）"
+    xy_x: "2026"
+    xy_y: 1
+  - id: "log2"
+    kind: "折线点"
+    label: "绝大多数人（对数）"
+    xy_x: "2027"
+    xy_y: 1.6
+  - id: "log3"
+    kind: "折线点"
+    label: "绝大多数人（对数）"
+    xy_x: "2028"
+    xy_y: 2.0
+  - id: "log4"
+    kind: "折线点"
+    label: "绝大多数人（对数）"
+    xy_x: "2029"
+    xy_y: 2.3
+  - id: "log5"
+    kind: "折线点"
+    label: "绝大多数人（对数）"
+    xy_x: "2030"
+    xy_y: 2.5
+  - id: "lin"
+    kind: "折线点"
+    label: "持续学习者（线性）"
+    xy_x: "2026"
+    xy_y: 1
+  - id: "lin2"
+    kind: "折线点"
+    label: "持续学习者（线性）"
+    xy_x: "2027"
+    xy_y: 2
+  - id: "lin3"
+    kind: "折线点"
+    label: "持续学习者（线性）"
+    xy_x: "2028"
+    xy_y: 3
+  - id: "lin4"
+    kind: "折线点"
+    label: "持续学习者（线性）"
+    xy_x: "2029"
+    xy_y: 4
+  - id: "lin5"
+    kind: "折线点"
+    label: "持续学习者（线性）"
+    xy_x: "2030"
+    xy_y: 5
+
+relations: []
+
+layout:
+  direction: "LR"
+
+pipeline:
+  target: "markdown"

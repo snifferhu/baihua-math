@@ -10,11 +10,11 @@
 | 渲染/MOTU-C2a-20261215-01.svg | motu render 输出（矢量；README 链接用） |
 | 渲染/MOTU-C2a-20261215-01.png | motu render 输出（位图；README 显示用这个） |
 | MOTU-C6-20261228-01.yaml | 认知幻觉三曲线 动谱源（设计导论 1.1 配图；改图改这里） |
-| MOTU-C6-20261228-01.md | 指针件（v0.4 起渲染走 matplotlib 脚本，本文件不含 mermaid 代码） |
+| MOTU-C6-20261228-01.md | 指针件（v0.4 起渲染走 matplotlib 脚本；**v0.5 已签收**，2026-12-28 用户，见 yaml meta.signoff） |
 | scripts/render-c6-tri-curve.py | 三曲线渲染脚本（matplotlib；读 yaml 产 SVG＋PNG；v0.4 起替代 mermaid 链） |
 | 渲染/_motu-c6-theme.json | （历史）mermaid 折线配色主题；v0.4 起 matplotlib 脚本内置同款 Okabe-Ito 色，此文件仅存档 |
-| 渲染/MOTU-C6-20261228-01.svg | matplotlib 输出（矢量；线性轴主图＋对数轴副图） |
-| 渲染/MOTU-C6-20261228-01.png | matplotlib 输出（位图；docs/设计导论.md 1.1 嵌这个） |
+| 渲染/MOTU-C6-20261228-01.svg | matplotlib 输出（矢量；线性轴主图＋对数轴副图；v0.5 已签收版本） |
+| 渲染/MOTU-C6-20261228-01.png | matplotlib 输出（位图；docs/设计导论.md 1.1 嵌这个；v0.5 已签收版本） |
 
 > Gitee 的 raw 把 `.svg` 以 `text/plain` 返回，Markdown 图片标签不把它当图显示；README 里嵌 PNG，SVG 只作矢量链接。
 
